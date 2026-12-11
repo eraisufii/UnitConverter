@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#F4F6FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#172B4D</color>
+    <color name="text_secondary">#77869B</color>
+    <color name="accent_blue">#54759B</color>
+    <color name="input_background">#F5F7FA</color>
+    <color name="border_color">#DFE5EE</color>
+    <color name="result_background">#E5EDF8</color>
+    <color name="button_text">#FFFFFF</color>
+
+    <color name="dark_screen_background">#101B2B</color>
+    <color name="dark_card_background">#1C2B40</color>
+    <color name="dark_text_primary">#F1F5FA</color>
+    <color name="dark_text_secondary">#A7B5C8</color>
+    <color name="dark_accent_blue">#85A6CC</color>
+    <color name="dark_input_background">#26384E</color>
+    <color name="dark_border_color">#354861</color>
+    <color name="dark_result_background">#263D59</color>
+
+</resources>
